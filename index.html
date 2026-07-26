@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gdr2other Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>gdr2other Converter</h1>
+
+        <label for="fileInput">Upload Macro File</label>
+        <input type="file" id="fileInput">
+
+        <label for="formatSelect">Convert To</label>
+        <select id="formatSelect">
+            <option value="gdr">GDR (.gdr)</option>
+            <option value="re">GDH (.re)</option>
+            <option value="re3">GDH (.re3)</option>
+        </select>
+
+        <button id="convertBtn">Convert</button>
+
+        <div id="status"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

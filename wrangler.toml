@@ -1,0 +1,6 @@
+name = "gdr2other"
+main = "functions/index.js"
+compatibility_date = "2026-01-01"
+
+[site]
+bucket = "./"
